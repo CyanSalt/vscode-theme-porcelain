@@ -290,6 +290,9 @@ export function createPorcelainTheme(metadata: PorcelainThemeMetadata, colors: P
       'editorStickyScroll.background': colors.bg.elevated,
       'editorStickyScrollHover.background': colors.bg.elevated,
       'menu.separatorBackground': colors.border.default,
+
+      'modernActivityBar.border': transparentColor,
+      'modernSideBar.border': transparentColor,
     },
     semanticTokenColors: {
       class: languageColors.type,
