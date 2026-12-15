@@ -66,14 +66,14 @@
     ]
   },
   "devDependencies": {
-    "@cyansalt/eslint-config": "^4.5.0",
+    "@cyansalt/eslint-config": "^4.6.0",
     "@cyansalt/tsconfig": "^3.0.2",
-    "@types/node": "^24.12.2",
-    "@vscode/vsce": "^3.7.1",
-    "colord": "^2.9.3",
-    "eslint": "^9.39.4",
-    "ovsx": "^0.10.10",
-    "tsx": "^4.21.0",
-    "typescript": "^5.9.3"
+    "@types/node": "^24.19.5",
+    "@vscode/vsce": "^4.1.1",
+    "colord": "^2.14.1",
+    "eslint": "^10.17.0",
+    "ovsx": "^1.5.0",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3"
   }
 }
